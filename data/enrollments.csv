@@ -1,0 +1,26 @@
+student_id,student_name,department,course_code,course_name,credits,grade
+S101,Noura,CS,CS4074,Big Data Analytics,3,A
+S102,Sara,CS,CS4074,Big Data Analytics,3,B+
+S103,Lama,CS,CS4074,Big Data Analytics,3,A
+S104,Reem,ECE,CS4074,Big Data Analytics,3,B
+S105,Dana,CS,CS4082,Machine Learning,3,A+
+S106,Noura,CS,CS4082,Machine Learning,3,A
+S107,Huda,CS,CS4082,Machine Learning,3,B+
+S108,Amal,ECE,ECE333,Intro to AI,3,B
+S109,Fatima,ECE,ECE333,Intro to AI,3,A
+S110,Rawan,ECE,ECE333,Intro to AI,3,C+
+S111,Maha,ECE,ECE333,Intro to AI,3,B+
+S112,Sara,CS,CS4083,NLP,3,A
+S113,Lama,CS,CS4083,NLP,3,A+
+S114,Huda,CS,CS4083,NLP,3,B
+S115,Dana,CS,CS4086,Advanced AI,3,A
+S116,Noura,CS,CS4086,Advanced AI,3,A+
+S117,Reem,ECE,CS4086,Advanced AI,3,B+
+S118,Amal,ECE,ECE301,Signal Processing,3,C
+S119,Fatima,ECE,ECE301,Signal Processing,3,B
+S120,Maha,ECE,ECE301,Signal Processing,3,B+
+S121,Rawan,ECE,ECE301,Signal Processing,3,A
+S122,Sara,CS,CS4074,Big Data Analytics,3,A+
+S123,Huda,CS,CS4074,Big Data Analytics,3,B
+S124,Dana,CS,CS4083,NLP,3,A
+S125,Fatima,ECE,ECE333,Intro to AI,3,A+
